@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário de Bordo ⚓</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚓ Diário de Bordo</h1>
+            <p>Registre suas atividades diárias e pensamentos</p>
+            <button id="btn-instalar" class="btn-install">Instalar Aplicativo</button>
+        </header>
+
+        <main>
+            <section class="card-form">
+                <h2>Nova Entrada</h2>
+                <form id="diario-form">
+                    <div class="form-group">
+                        <label for="txt-titulo">Título da Atividade</label>
+                        <input type="text" id="txt-titulo" placeholder="Ex: Patrulhamento ou Estudo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="txt-data">Data</label>
+                        <input type="date" id="txt-data" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="txt-descricao">Descrição detalhada</label>
+                        <textarea id="txt-descricao" rows="4" placeholder="O que você realizou hoje?..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">📝 Registrar no Diário</button>
+                </form>
+            </section>
+
+            <section class="card-list">
+                <h2>Registros de Bordo (<span id="total-registros">0</span>)</h2>
+                <div id="historico-list" class="historico-grid">
+                    </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

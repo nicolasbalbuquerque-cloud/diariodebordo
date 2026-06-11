@@ -1,0 +1,32 @@
+{
+  "short_name": "DiárioBordo",
+  "name": "Diário de Bordo - Registro de Atividades",
+  "description": "Aplicação PWA para registrar atividades diárias com suporte offline e visual náutico.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Painel de Controle do Diário"
+    }
+  ],
+  "start_url": "/index.html",
+  "background_color": "#1a2639",
+  "theme_color": "#141d2b",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["utilities", "productivity"]
+}
